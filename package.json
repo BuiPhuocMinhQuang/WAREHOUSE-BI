@@ -1,0 +1,22 @@
+{
+  "name": "warehouse-bi-nguyen-thanh",
+  "version": "1.0.0",
+  "description": "He thong quan ly kho hang va phan tich Excel - Cong ty Nguyen Thanh",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.8.1",
+    "connect-sqlite3": "^0.9.15",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-session": "^1.18.1",
+    "helmet": "^8.0.0",
+    "multer": "^1.4.5-lts.2",
+    "xlsx": "^0.18.5",
+    "dotenv": "^16.4.7"
+  }
+}
